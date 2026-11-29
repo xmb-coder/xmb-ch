@@ -569,7 +569,7 @@
 <!-- ── Hero ────────────────────────────────────────────────────────────── -->
 <section class="hero">
   <div class="container">
-    <span class="badge">Open Source · ESP32-S3</span>
+    <span class="badge">ESP32-S3 · Switzerland</span>
     <h1>
       Your wall-mounted<br/>
       <span class="grad">Swiss transit display.</span>
@@ -666,8 +666,8 @@
         <div class="stat-label">Departure refresh</div>
       </div>
       <div>
-        <div class="stat-num grad">100%</div>
-        <div class="stat-label">Open source</div>
+        <div class="stat-num grad">24/7</div>
+        <div class="stat-label">Unattended operation</div>
       </div>
     </div>
   </div>
@@ -1195,13 +1195,8 @@
       </details>
 
       <details>
-        <summary>Can I add my own theme?</summary>
-        <p>Select the <strong>Custom</strong> theme in a stop profile's settings. Custom colours can be edited by rebuilding the firmware with your preferred hex colour values in <code>domain.cpp</code> and flashing via WebOTA.</p>
-      </details>
-
-      <details>
         <summary>Does it work outside Switzerland?</summary>
-        <p>The transport provider is specific to the Swiss Transport API. Weather (Open-Meteo) works worldwide. If you want to integrate a different transit API, the <code>ITransportProvider</code> interface in <code>transport.hpp</code> is designed to be replaced.</p>
+        <p>The transport data source is specific to the Swiss Transport API. Weather (Open-Meteo) works worldwide. Support for additional transit providers is not available in the current version.</p>
       </details>
 
       <details>
@@ -1231,12 +1226,72 @@
   </div>
 </section>
 
+<!-- ── Third-party notices ──────────────────────────────────────────────── -->
+<div class="divider"></div>
+<section class="section--tight" id="notices">
+  <div class="container">
+    <h2 style="font-size:1.1rem;font-weight:700;margin-bottom:1.25rem;">Third-party component notices</h2>
+    <p style="color:var(--muted);font-size:.85rem;margin-bottom:1.5rem;max-width:760px;">
+      The StopBox firmware incorporates the following third-party components. Their licence
+      terms apply to any redistribution of the firmware binary.
+    </p>
+    <div style="display:flex;flex-direction:column;gap:.75rem;max-width:900px;">
+
+      <details>
+        <summary>AsyncTCP &amp; ESPAsyncWebServer — LGPL v3</summary>
+        <p>
+          AsyncTCP (v3.3.2, copyright Hristo Gochkov, Mathieu Carbou) and ESPAsyncWebServer
+          (v3.6.0, copyright Hristo Gochkov, Mathieu Carbou, Emil Muratov) are licensed under
+          the <strong>GNU Lesser General Public License version&nbsp;3</strong>.
+          The unmodified source code of these libraries is available at:<br/>
+          &nbsp;·&nbsp; <a href="https://github.com/mathieucarbou/AsyncTCP" target="_blank" rel="noopener">github.com/mathieucarbou/AsyncTCP</a><br/>
+          &nbsp;·&nbsp; <a href="https://github.com/mathieucarbou/ESPAsyncWebServer" target="_blank" rel="noopener">github.com/mathieucarbou/ESPAsyncWebServer</a><br/>
+          The full text of the LGPL v3 licence is available at
+          <a href="https://www.gnu.org/licenses/lgpl-3.0.txt" target="_blank" rel="noopener">gnu.org/licenses/lgpl-3.0.txt</a>.
+        </p>
+      </details>
+
+      <details>
+        <summary>LovyanGFX — FreeBSD Licence</summary>
+        <p>
+          Copyright © 2020 lovyan03 (<a href="https://github.com/lovyan03/LovyanGFX" target="_blank" rel="noopener">github.com/lovyan03/LovyanGFX</a>).
+          All rights reserved.
+        </p>
+        <p>
+          Redistribution and use in source and binary forms, with or without modification,
+          are permitted provided that the following conditions are met:
+        </p>
+        <ul>
+          <li>Redistributions of source code must retain the above copyright notice,
+              this list of conditions and the following disclaimer.</li>
+          <li>Redistributions in binary form must reproduce the above copyright notice,
+              this list of conditions and the following disclaimer in the documentation
+              and/or other materials provided with the distribution.</li>
+        </ul>
+        <p>
+          THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+          ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+          WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+          IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT,
+          INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+          BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+          DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+          LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
+          OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED
+          OF THE POSSIBILITY OF SUCH DAMAGE.
+        </p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
 <!-- ── Footer ───────────────────────────────────────────────────────────── -->
 <footer>
   <div class="container">
     <div class="footer-inner">
       <p>
-        <strong>StopBox</strong> &nbsp;·&nbsp; Open source &nbsp;·&nbsp; Made with ♥ in Switzerland
+        <strong>StopBox</strong> &nbsp;·&nbsp; Made with ♥ in Switzerland
       </p>
       <div class="footer-links">
         <a href="#features">Features</a>
